@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>StyleAI</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="app">
+
+    <header class="header">
+        <h1>StyleAI</h1>
+        <p>AI-powered personal styling assistant</p>
+    </header>
+
+    <div class="card">
+        <form id="uploadForm">
+
+            <label class="upload-box">
+                <input type="file" name="image" id="imageInput" hidden required>
+                <span id="uploadText">📸 Upload your photo</span>
+            </label>
+            <p id="fileName"></p>
+
+            <div class="section">
+                <label>Gender</label>
+                <div class="row">
+                    <label><input type="radio" name="gender" value="Male" checked> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </div>
+            </div>
+
+            <div class="section">
+                <label>Preferred Style</label>
+                <select name="style" required>
+                    <option value="Formal">Formal</option>
+                    <option value="Casual">Casual</option>
+                    <option value="Partywear">Partywear</option>
+                    <option value="Ethnic">Ethnic</option>
+                </select>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                Get Complete Style Analysis
+            </button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h3>🎨 Recommended Colors</h3>
+        <div id="colorPalette" class="palette"></div>
+    </div>
+
+    <div class="card">
+        <h3>📝 Style Analysis</h3>
+        <pre id="summaryText">Your personalized analysis will appear here ✨</pre>
+    </div>
+
+    <div class="card">
+        <h3>🛍️ Shop This Style</h3>
+        <div id="shoppingLinks" class="shop-links"></div>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
